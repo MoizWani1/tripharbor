@@ -1,12 +1,12 @@
-Tourly - Travel agancy
+TripHarbor - Explore Gilgit-Baltistan
 
 # HEADER
 
 <ion-icon name="call-outline"></ion-icon>
-For Further Inquires :
+Travel enquiries
 +923193672223
 
-alt = Tourly logo
+alt = TripHarbor logo
 
 aria-label = Search
 <ion-icon name="search"></ion-icon>
@@ -18,13 +18,13 @@ aria-label = Open Menu
 <ion-icon name="logo-twitter"></ion-icon>
 <ion-icon name="logo-youtube"></ion-icon>
 
-alt = Tourly logo
+alt = TripHarbor logo
 
 aria-label = Close Menu
 <ion-icon name="close-outline"></ion-icon>
 
 home
-about us
+Tour finder
 destination
 packages
 gallery
@@ -36,26 +36,26 @@ Book Now
 
 # HERO
 
-Journey to explore world
+Explore Gilgit-Baltistan
 
-Ac mi duis mollis. Sapiente? Scelerisque quae, penatibus? Suscipit class corporis nostra rem quos voluptatibus habitant? Fames, vivamus minim nemo enim, gravida lobortis quasi, eum.
+Follow the Karakoram Highway through Hunza, discover Skardu's lakes and forts, and see Nanga Parbat from the trails above Fairy Meadows.
 
-Learn more
-Book now
+Explore destinations
+View tour packages
 
 
 
 # TOUR SEARCH
 
-Search Destination* 
-placeholder = Enter Destination
+Destination*
+placeholder = e.g. Hunza or Skardu
 
-Pax Number* 
-placeholder = No.of People
+Travellers*
+placeholder = Number of travellers
 
-Checkin Date*
+Check-in date*
 
-Checkout Date*
+Check-out date*
 
 Inquire now
 
@@ -63,13 +63,13 @@ Inquire now
 
 # POPULAR
 
-Uncover place
+Discover the north
 
-Popular destination
+Popular destinations
 
-Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium. Sit ornare mollitia tenetur, aptent.
+Start with the historic forts of Hunza, the mountain lakes of Skardu or the walking trails of Diamer.
 
-alt = San miguel, italy
+alt = Baltit Fort above Karimabad in Hunza
 
 <ion-icon name="star"></ion-icon>
 <ion-icon name="star"></ion-icon>
@@ -77,50 +77,50 @@ alt = San miguel, italy
 <ion-icon name="star"></ion-icon>
 <ion-icon name="star"></ion-icon>
 
-Italy
+Hunza Valley
 
-San miguel
+Baltit Fort
 
-Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+Visit the hilltop fort in Karimabad for views across the Hunza Valley.
 
-alt = Burj khalifa, dubai
+alt = Upper Kachura Lake surrounded by mountains near Skardu
 
-Dubai
+Skardu District
 
-Burj khalifa
+Upper Kachura Lake
 
-alt = Kyoto temple, japan
+alt = Mountain scenery at Fairy Meadows in Gilgit-Baltistan
 
-Japan
+Diamer District
 
-Kyoto temple
+Fairy Meadows
 
-More destintion
+See the photo gallery
 
 
 
 # PACKAGE
 
-Popular Packeges
+Popular packages
 
-Checkout Our Packeges
+Gilgit-Baltistan tours
 
-Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium. Sit ornare mollitia tenetur, aptent.
+Choose a trip around Hunza's lakes, the high plains of Deosai or the heritage sites of Shigar.
 
-alt = Experience The Great Holiday On Beach
+alt = Turquoise water at Attabad Lake in Hunza
 
-Experience The Great Holiday On Beach
+Attabad Lake and Upper Hunza
 
-Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque, cras, aspernatur.
+Explore the turquoise waters of Attabad Lake and the villages along the Karakoram Highway.
 
 <ion-icon name="time"></ion-icon>
 7D/6N
 
 <ion-icon name="people"></ion-icon>
-pax: 10
+10 travellers
 
 <ion-icon name="location"></ion-icon>
-Malaysia
+Attabad Lake, Hunza
 
 (25 reviews)
 
@@ -135,13 +135,13 @@ PKR 750
 
 Book Now
 
-alt = Summer Holiday To The Oxolotan River
-Summer Holiday To The Oxolotan River
+alt = Open high-altitude landscape in Deosai National Park
+Deosai Plains and Sheosar Lake
 (20 reviews)
 PKR 520
 
-alt = Santorini Island's Weekend Vacation
-Santorini Island's Weekend Vacation
+alt = Historic Shigar Fort in the Shigar Valley
+Shigar Valley Heritage Tour
 (40 reviews)
 PKR 660
 
@@ -153,35 +153,35 @@ View All Packages
 # GALLERY
 
 Photo Gallery
-Photo's From Travellers
+Gilgit-Baltistan in photos
 
-Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium. Sit ornare mollitia tenetur, aptent.
+From the Passu Cones and Rakaposhi to Skardu's Cold Desert, Sheosar Lake and Khunjerab Pass.
 
-alt = Gallery image
+Gallery: Passu Cones, Katpana Cold Desert, Rakaposhi, Sheosar Lake and Khunjerab Pass
 
 
 
 # CTA
 
-Call To Action
+Plan your trip
 
-Ready For Unforgatable Travel. Remember Us!
+Ready to visit Gilgit-Baltistan?
 
-Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium. Sit ornare mollitia tenetur, aptent.
+Tell us your travel dates, group size and the places you want to see. We can help you plan a route.
 
-Contact Us !
+Contact us
 
 
 
 # FOOTER
 
-alt = Tourly logo
+alt = TripHarbor logo
 
-Urna ratione ante harum provident, eleifend, vulputate molestiae proin fringilla, praesentium magna conubia at perferendis, pretium, aenean aut ultrices.
+TripHarbor features mountain journeys, lakeside stops and cultural sites across Gilgit-Baltistan.
 
 Contact Us
 
-Feel free to contact and reach us !!
+Get in touch to plan your trip.
 
 <ion-icon name="call-outline"></ion-icon>
 +923193672223
@@ -190,9 +190,9 @@ Feel free to contact and reach us !!
 Moizwani6@gmail.com
 
 <ion-icon name="location-outline"></ion-icon>
-Saddar, Rawalpindi, Pakistan
+Gilgit-Baltistan, Pakistan
 
-Subscribe our newsletter for more update & news !!
+Subscribe for travel news and updates from Gilgit-Baltistan.
 
 placeholder = Enter Your Email
 

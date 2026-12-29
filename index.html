@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TripHarbor - Travel agancy</title>
+  <title>TripHarbor - Explore Gilgit-Baltistan</title>
+  <meta name="description" content="Explore Hunza, Skardu and the mountain valleys of Gilgit-Baltistan with TripHarbor.">
 
   <!-- 
     - favicon
@@ -15,7 +16,7 @@
   <!-- 
     - custom css link
   -->
-  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/style.css?v=gilgit-baltistan">
 
   <!-- 
     - google font link
@@ -47,7 +48,7 @@
           </div>
 
           <div class="wrapper">
-            <p class="helpline-title">For Further Inquires :</p>
+            <p class="helpline-title">Travel enquiries</p>
 
             <p class="helpline-number">+923193672223</p>
           </div>
@@ -119,7 +120,7 @@
             </li>
 
             <li>
-              <a href="#" class="navbar-link" data-nav-link>about us</a>
+              <a href="#tour-search" class="navbar-link" data-nav-link>Tour finder</a>
             </li>
 
             <li>
@@ -163,18 +164,17 @@
       <section class="hero" id="home">
         <div class="container">
 
-          <h2 class="h1 hero-title">Journey to explore world</h2>
+          <h2 class="h1 hero-title">Explore Gilgit-Baltistan</h2>
 
           <p class="hero-text">
-            Ac mi duis mollis. Sapiente? Scelerisque quae, penatibus? Suscipit class corporis nostra rem quos
-            voluptatibus habitant?
-            Fames, vivamus minim nemo enim, gravida lobortis quasi, eum.
+            Follow the Karakoram Highway through Hunza, discover Skardu's lakes and forts, and see Nanga Parbat
+            from the trails above Fairy Meadows.
           </p>
 
           <div class="btn-group">
-            <button class="btn btn-primary">Learn more</button>
+            <a href="#destination" class="btn btn-primary">Explore destinations</a>
 
-            <button class="btn btn-secondary">Book now</button>
+            <a href="#package" class="btn btn-secondary">View tour packages</a>
           </div>
 
         </div>
@@ -188,32 +188,33 @@
         - #TOUR SEARCH
       -->
 
-      <section class="tour-search">
+      <section class="tour-search" id="tour-search">
         <div class="container">
 
           <form action="" class="tour-search-form">
 
             <div class="input-wrapper">
-              <label for="destination" class="input-label">Search Destination*</label>
+              <label for="destination" class="input-label">Destination*</label>
 
-              <input type="text" name="destination" id="destination" required placeholder="Enter Destination"
+              <input type="text" name="destination" id="destination" required placeholder="e.g. Hunza or Skardu"
                 class="input-field">
             </div>
 
             <div class="input-wrapper">
-              <label for="people" class="input-label">Pax Number*</label>
+              <label for="people" class="input-label">Travellers*</label>
 
-              <input type="number" name="people" id="people" required placeholder="No.of People" class="input-field">
+              <input type="number" name="people" id="people" min="1" required placeholder="Number of travellers"
+                class="input-field">
             </div>
 
             <div class="input-wrapper">
-              <label for="checkin" class="input-label">Checkin Date**</label>
+              <label for="checkin" class="input-label">Check-in date*</label>
 
               <input type="date" name="checkin" id="checkin" required class="input-field">
             </div>
 
             <div class="input-wrapper">
-              <label for="checkout" class="input-label">Checkout Date*</label>
+              <label for="checkout" class="input-label">Check-out date*</label>
 
               <input type="date" name="checkout" id="checkout" required class="input-field">
             </div>
@@ -236,14 +237,12 @@
       <section class="popular" id="destination">
         <div class="container">
 
-          <p class="section-subtitle">Uncover place</p>
+          <p class="section-subtitle">Discover the north</p>
 
-          <h2 class="h2 section-title">Popular destination</h2>
+          <h2 class="h2 section-title">Popular destinations</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+            Start with the historic forts of Hunza, the mountain lakes of Skardu or the walking trails of Diamer.
           </p>
 
           <ul class="popular-list">
@@ -252,7 +251,8 @@
               <div class="popular-card">
 
                 <figure class="card-img">
-                  <img src="./assets/images/popular-1.jpg" alt="San miguel, italy" loading="lazy">
+                  <img src="./assets/images/popular-1.jpg?v=gilgit-baltistan" alt="Baltit Fort above Karimabad in Hunza"
+                    loading="lazy">
                 </figure>
 
                 <div class="card-content">
@@ -266,15 +266,15 @@
                   </div>
 
                   <p class="card-subtitle">
-                    <a href="#">Italy</a>
+                    <a href="#">Hunza Valley</a>
                   </p>
 
                   <h3 class="h3 card-title">
-                    <a href="#">San miguel</a>
+                    <a href="#">Baltit Fort</a>
                   </h3>
 
                   <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+                    Visit the hilltop fort in Karimabad for views across the Hunza Valley.
                   </p>
 
                 </div>
@@ -286,7 +286,8 @@
               <div class="popular-card">
 
                 <figure class="card-img">
-                  <img src="./assets/images/popular-2.jpg" alt="Burj khalifa, dubai" loading="lazy">
+                  <img src="./assets/images/popular-2.jpg?v=gilgit-baltistan"
+                    alt="Upper Kachura Lake surrounded by mountains near Skardu" loading="lazy">
                 </figure>
 
                 <div class="card-content">
@@ -300,15 +301,15 @@
                   </div>
 
                   <p class="card-subtitle">
-                    <a href="#">Dubai</a>
+                    <a href="#">Skardu District</a>
                   </p>
 
                   <h3 class="h3 card-title">
-                    <a href="#">Burj khalifa</a>
+                    <a href="#">Upper Kachura Lake</a>
                   </h3>
 
                   <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+                    Spend an afternoon by the clear waters of Upper Kachura Lake, a short drive from Skardu.
                   </p>
 
                 </div>
@@ -320,7 +321,8 @@
               <div class="popular-card">
 
                 <figure class="card-img">
-                  <img src="./assets/images/popular-3.jpg" alt="Kyoto temple, japan" loading="lazy">
+                  <img src="./assets/images/popular-3.jpg?v=gilgit-baltistan"
+                    alt="Mountain scenery at Fairy Meadows in Gilgit-Baltistan" loading="lazy">
                 </figure>
 
                 <div class="card-content">
@@ -334,15 +336,15 @@
                   </div>
 
                   <p class="card-subtitle">
-                    <a href="#">Japan</a>
+                    <a href="#">Diamer District</a>
                   </p>
 
                   <h3 class="h3 card-title">
-                    <a href="#">Kyoto temple</a>
+                    <a href="#">Fairy Meadows</a>
                   </h3>
 
                   <p class="card-text">
-                    Fusce hic augue velit wisi ips quibusdam pariatur, iusto.
+                    Hike to the alpine meadows for views of Nanga Parbat and the surrounding peaks.
                   </p>
 
                 </div>
@@ -352,7 +354,7 @@
 
           </ul>
 
-          <button class="btn btn-primary">More destintion</button>
+          <a href="#gallery" class="btn btn-primary">See the photo gallery</a>
 
         </div>
       </section>
@@ -368,14 +370,12 @@
       <section class="package" id="package">
         <div class="container">
 
-          <p class="section-subtitle">Popular Packeges</p>
+          <p class="section-subtitle">Popular packages</p>
 
-          <h2 class="h2 section-title">Checkout Our Packeges</h2>
+          <h2 class="h2 section-title">Gilgit-Baltistan tours</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+            Choose a trip around Hunza's lakes, the high plains of Deosai or the heritage sites of Shigar.
           </p>
 
           <ul class="package-list">
@@ -384,16 +384,16 @@
               <div class="package-card">
 
                 <figure class="card-banner">
-                  <img src="./assets/images/packege-1.jpg" alt="Experience The Great Holiday On Beach" loading="lazy">
+                  <img src="./assets/images/packege-1.jpg?v=gilgit-baltistan" alt="Turquoise water at Attabad Lake in Hunza"
+                    loading="lazy">
                 </figure>
 
                 <div class="card-content">
 
-                  <h3 class="h3 card-title">Experience The Great Holiday On Beach</h3>
+                  <h3 class="h3 card-title">Attabad Lake and Upper Hunza</h3>
 
                   <p class="card-text">
-                    Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque,
-                    cras, aspernatur.
+                    Explore the turquoise waters of Attabad Lake and the villages along the Karakoram Highway.
                   </p>
 
                   <ul class="card-meta-list">
@@ -410,7 +410,7 @@
                       <div class="meta-box">
                         <ion-icon name="people"></ion-icon>
 
-                        <p class="text">pax: 10</p>
+                        <p class="text">10 travellers</p>
                       </div>
                     </li>
 
@@ -418,7 +418,7 @@
                       <div class="meta-box">
                         <ion-icon name="location"></ion-icon>
 
-                        <p class="text">Malaysia</p>
+                        <p class="text">Attabad Lake, Hunza</p>
                       </div>
                     </li>
 
@@ -458,16 +458,16 @@
               <div class="package-card">
 
                 <figure class="card-banner">
-                  <img src="./assets/images/packege-2.jpg" alt="Summer Holiday To The Oxolotan River" loading="lazy">
+                  <img src="./assets/images/packege-2.jpg?v=gilgit-baltistan"
+                    alt="Open high-altitude landscape in Deosai National Park" loading="lazy">
                 </figure>
 
                 <div class="card-content">
 
-                  <h3 class="h3 card-title">Summer Holiday To The Oxolotan River</h3>
+                  <h3 class="h3 card-title">Deosai Plains and Sheosar Lake</h3>
 
                   <p class="card-text">
-                    Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque,
-                    cras, aspernatur.
+                    Cross the open plateau of Deosai National Park and stop at Sheosar Lake when the route is open.
                   </p>
 
                   <ul class="card-meta-list">
@@ -484,7 +484,7 @@
                       <div class="meta-box">
                         <ion-icon name="people"></ion-icon>
 
-                        <p class="text">pax: 10</p>
+                        <p class="text">10 travellers</p>
                       </div>
                     </li>
 
@@ -492,7 +492,7 @@
                       <div class="meta-box">
                         <ion-icon name="location"></ion-icon>
 
-                        <p class="text">Malaysia</p>
+                        <p class="text">Deosai National Park</p>
                       </div>
                     </li>
 
@@ -532,16 +532,16 @@
               <div class="package-card">
 
                 <figure class="card-banner">
-                  <img src="./assets/images/packege-3.jpg" alt="Santorini Island's Weekend Vacation" loading="lazy">
+                  <img src="./assets/images/packege-3.jpg?v=gilgit-baltistan" alt="Historic Shigar Fort in the Shigar Valley"
+                    loading="lazy">
                 </figure>
 
                 <div class="card-content">
 
-                  <h3 class="h3 card-title">Santorini Island's Weekend Vacation</h3>
+                  <h3 class="h3 card-title">Shigar Valley Heritage Tour</h3>
 
                   <p class="card-text">
-                    Laoreet, voluptatum nihil dolor esse quaerat mattis explicabo maiores, est aliquet porttitor! Eaque,
-                    cras, aspernatur.
+                    Visit Shigar Fort and explore the villages and mountain landscapes of the Shigar Valley.
                   </p>
 
                   <ul class="card-meta-list">
@@ -558,7 +558,7 @@
                       <div class="meta-box">
                         <ion-icon name="people"></ion-icon>
 
-                        <p class="text">pax: 10</p>
+                        <p class="text">10 travellers</p>
                       </div>
                     </li>
 
@@ -566,7 +566,7 @@
                       <div class="meta-box">
                         <ion-icon name="location"></ion-icon>
 
-                        <p class="text">Malaysia</p>
+                        <p class="text">Shigar Valley</p>
                       </div>
                     </li>
 
@@ -622,43 +622,46 @@
 
           <p class="section-subtitle">Photo Gallery</p>
 
-          <h2 class="h2 section-title">Photo's From Travellers</h2>
+          <h2 class="h2 section-title">Gilgit-Baltistan in photos</h2>
 
           <p class="section-text">
-            Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque laudantium.
-            Sit ornare
-            mollitia tenetur, aptent.
+            From the Passu Cones and Rakaposhi to Skardu's Cold Desert, Sheosar Lake and Khunjerab Pass.
           </p>
 
           <ul class="gallery-list">
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-1.jpg" alt="Gallery image">
+                <img src="./assets/images/gallery-1.jpg?v=gilgit-baltistan" alt="The jagged Passu Cones in Upper Hunza"
+                  loading="lazy">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-2.jpg" alt="Gallery image">
+                <img src="./assets/images/gallery-2.jpg?v=gilgit-baltistan" alt="Katpana Cold Desert near Skardu"
+                  loading="lazy">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-3.jpg" alt="Gallery image">
+                <img src="./assets/images/gallery-3.jpg?v=gilgit-baltistan"
+                  alt="Rakaposhi above the autumn trees of Gilgit-Baltistan" loading="lazy">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-4.jpg" alt="Gallery image">
+                <img src="./assets/images/gallery-4.jpg?v=gilgit-baltistan" alt="Sheosar Lake in Deosai National Park"
+                  loading="lazy">
               </figure>
             </li>
 
             <li class="gallery-item">
               <figure class="gallery-image">
-                <img src="./assets/images/gallery-5.jpg" alt="Gallery image">
+                <img src="./assets/images/gallery-5.jpg?v=gilgit-baltistan" alt="The Karakoram Highway at Khunjerab Pass"
+                  loading="lazy">
               </figure>
             </li>
 
@@ -679,18 +682,16 @@
         <div class="container">
 
           <div class="cta-content">
-            <p class="section-subtitle">Call To Action</p>
+            <p class="section-subtitle">Plan your trip</p>
 
-            <h2 class="h2 section-title">Ready For Unforgatable Travel. Remember Us!</h2>
+            <h2 class="h2 section-title">Ready to visit Gilgit-Baltistan?</h2>
 
             <p class="section-text">
-              Fusce hic augue velit wisi quibusdam pariatur, iusto primis, nec nemo, rutrum. Vestibulum cumque
-              laudantium. Sit ornare
-              mollitia tenetur, aptent.
+              Tell us your travel dates, group size and the places you want to see. We can help you plan a route.
             </p>
           </div>
 
-          <a href="mailto:Moizwani6@gmail.com" class="btn btn-secondary">Contact Us !</a>
+          <a href="mailto:Moizwani6@gmail.com" class="btn btn-secondary">Contact us</a>
 
         </div>
       </section>
@@ -718,9 +719,7 @@
           </a>
 
           <p class="footer-text">
-            Urna ratione ante harum provident, eleifend, vulputate molestiae proin fringilla, praesentium magna conubia
-            at
-            perferendis, pretium, aenean aut ultrices.
+            TripHarbor features mountain journeys, lakeside stops and cultural sites across Gilgit-Baltistan.
           </p>
 
         </div>
@@ -730,7 +729,7 @@
           <h4 class="contact-title">Contact Us</h4>
 
           <p class="contact-text">
-            Feel free to contact and reach us !!
+            Get in touch to plan your trip.
           </p>
 
           <ul>
@@ -750,7 +749,7 @@
             <li class="contact-item">
               <ion-icon name="location-outline"></ion-icon>
 
-              <address>Saddar, Rawalpindi, Pakistan</address>
+              <span>Gilgit-Baltistan, Pakistan</span>
             </li>
 
           </ul>
@@ -760,7 +759,7 @@
         <div class="footer-form">
 
           <p class="form-text">
-            Subscribe our newsletter for more update & news !!
+            Subscribe for travel news and updates from Gilgit-Baltistan.
           </p>
 
           <form action="" class="form-wrapper">
@@ -793,6 +792,10 @@
 
           <li>
             <a href="#" class="footer-bottom-link">FAQ</a>
+          </li>
+
+          <li>
+            <a href="https://github.com/MoizWani1/tripharbor#photo-credits" class="footer-bottom-link">Photo credits</a>
           </li>
 
         </ul>
